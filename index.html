@@ -1,0 +1,186 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>白金勋章工坊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0,#162c41,transparent 66%),#09111c;color:#e3edf6;font:14px/1.5 "Noto Sans SC","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums;--line:#293d51;--gold:#f5d295;--mint:#7ae0cb;color-scheme:dark}
+main,header{width:min(1170px,96%);margin:auto}header,.row,.group,.bar,nav{display:flex;align-items:center;gap:9px}header{padding:17px 0}header svg{width:41px}h1,h2,p{margin:0}h1{font-size:20px;letter-spacing:2px}h2{font-size:15px;font-weight:600}.sp{flex:1}small,.muted,footer{color:#9db2c7;font-size:12px}button,input,select,textarea{font:inherit;color:inherit;background:#172a3d;border:1px solid #344c62;padding:7px 12px;border-radius:7px;min-width:0}button,select{cursor:pointer}button:hover:not(:disabled),select:hover,input:focus{border-color:var(--gold);color:var(--gold)}button:disabled{opacity:.4;cursor:default}button:focus-visible{outline:2px solid var(--gold)}.accent{color:var(--gold);background:#352f27;border-color:#796244}
+main{display:grid;grid-template-columns:minmax(550px,1fr) 335px;gap:16px;align-items:start}article,section,dialog{border:1px solid #31465a;border-radius:13px;background:#101e2d;overflow:hidden}aside{display:grid;gap:12px;position:sticky;top:10px}section{padding:17px 19px}.bar{padding:15px;background:linear-gradient(110deg,#1b3047,#13263a);border-bottom:1px solid var(--line);flex-wrap:wrap}.bar button{padding:5px 10px;font-size:13px}.group{padding:9px 18px;background:#152739;color:#adc3d8;font-size:12px;letter-spacing:1px}.group span{margin-left:auto;color:#98b4ce;letter-spacing:0}.slot{display:grid;grid-template-columns:105px 1fr 70px;align-items:center;padding:5px 17px;gap:6px;border-bottom:1px solid #203346}.slot:last-child{border:none}.slot:hover{background:#172a3c}.slot svg{width:21px;height:21px;color:#a6bfd4}.slot strong{font-weight:500}.slot output{text-align:right;color:#b6c9db;font:600 15px "Segoe UI"}.slot output.warn{color:var(--gold)}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}nav button{padding:4px 1px;font-size:13px;background:#122234;border-color:#24394c;color:#9eb3ca;transition:background .12s}nav [aria-pressed=true]{color:var(--c);border-color:color-mix(in srgb,var(--c) 58%,#152436);background:color-mix(in srgb,var(--c) 14%,#102030);font-weight:600}
+.hero{background:radial-gradient(ellipse at 110% 0%,#28485a,transparent 70%),linear-gradient(130deg,#1d344a,#122132);position:relative}.hero svg{position:absolute;width:144px;right:-13px;top:-23px;opacity:.13;pointer-events:none}#total{font:bold 48px/1.35 "Segoe UI";color:var(--gold);letter-spacing:1px}.meter{height:6px;background:#0b1826;border-radius:6px;overflow:hidden;margin:13px 0}#fill{height:100%;background:linear-gradient(90deg,#60c9c4,#f2d28d);transition:width .2s}.goal{display:flex;justify-content:space-between;margin-top:8px}.goal b{font-weight:500;color:#bed1e4}.ok{color:var(--mint)!important}#note{color:var(--gold);font-size:12px;margin-top:8px}#note:empty{display:none}
+section .row{justify-content:space-between}section h2{margin-bottom:9px}section .entry{min-height:30px;color:#bccddd}.entry b{color:#edf6ff;font-weight:500}#bag{width:106px;text-align:right;color:var(--mint);padding:5px 9px}hr{border:0;border-bottom:1px solid var(--line);margin:11px 0}select{width:100%;margin:3px 0 9px}aside button{flex:1;padding:6px}footer{text-align:center;padding:13px}dialog{max-height:92vh;overflow:auto;width:min(680px,96%);color:inherit;padding:22px}dialog::backdrop{background:#030a13d9}dialog p{margin:12px 0;color:#b9cbdd}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:center}td input{width:75px;padding:4px}a{color:var(--mint)}textarea{width:100%;resize:vertical;height:145px}#copy{min-width:74px}#status{color:var(--mint);font-size:12px}
+@media(max-width:950px){main{grid-template-columns:1fr}aside{position:static;grid-row:1;grid-template-columns:1fr 1fr}aside section:last-child{grid-column:1/-1}.slot{padding:5px 8px;grid-template-columns:86px 1fr 48px}}@media(max-width:620px){header{flex-wrap:wrap}aside{display:block}section{margin-bottom:7px}.slot{grid-template-columns:1fr auto}nav{grid-row:2;grid-column:1/-1}.bar h2{width:100%}.bar{gap:4px}.bar button{font-size:12px;padding:5px}.slot output{grid-column:2;grid-row:1}header button{padding:5px;font-size:12px}}
+nav:first-of-type{grid-template-columns:repeat(5,1fr)}.slot nav.mainhand{grid-template-columns:repeat(6,minmax(0,1fr))}.mainhand button{font-size:12px}.mainhand span{display:block;font-size:13px}nav button:disabled{opacity:.38;cursor:not-allowed}td input{width:clamp(44px,11vw,75px)}@media(max-width:620px){td,th{padding:3px}dialog{padding:10px}}
+#sale{width:126px;text-align:right;padding:5px 9px;color:var(--mint)}#unit{color:var(--gold);font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}#unitHint{display:block;font-size:12px}#sale[aria-invalid=true]{border-color:#ffad82}#archive{width:min(1170px,96%);margin:16px auto 0}#archive .row{flex-wrap:wrap}#archive h2{margin:0}#count{color:var(--mint);margin-left:8px}#profile{display:grid;grid-template-columns:1.2fr 1fr 1.5fr 1.7fr auto;gap:10px;align-items:end;margin:14px 0 10px}#profile label{color:#adc3d8;font-size:13px;min-width:0}#profile input,#profile select{margin-bottom:0;height:39px;display:block;width:100%;margin-top:5px;background:#0d1927;color:#eef6ff;font-size:14px}#notice{color:var(--mint)}#archive table{min-width:790px}#archive td,#archive th{text-align:left;padding:11px 8px}#archive th{background:#16283a;color:#a9bfd4;font-weight:500}#archive td{overflow-wrap:anywhere;max-width:185px}#archive td:nth-child(4){color:var(--gold)}#archive td:nth-child(6){color:var(--mint)}#archive tr:hover{background:#172a3c}#archive td:last-child{white-space:nowrap;text-align:right}#archive td button{padding:4px 10px;margin-left:6px}#archive td.empty{text-align:center;color:#9db2c7;padding:24px}#records{overflow:auto;margin-top:12px}#query{max-width:100%}@media(max-width:760px){#profile{grid-template-columns:1fr 1fr}#profile button{grid-column:1/-1}}
+</style>
+<header><div id=logo></div><h1>白金勋章工坊</h1><div class=sp></div><span id=status></span><button id=paste>粘贴装备</button><button id=config>装备单价</button><button class=accent id=copy>复制结果</button></header>
+<main><article><div class=bar><h2>PVP 装备</h2><span class=sp></span><button data-all=1>全军团长</button><button data-all=2>全亲卫</button><button data-all=4>各部位最高档</button><button id=undo>撤销</button><button id=clear>清空</button></div><div id=list></div></article>
+<aside><section class=hero><div id=water></div><h2>白金总进度</h2><div><span id=total>0</span>　枚</div><small id=caption></small><div class=meter><div id=fill></div></div><div class=goal>3,500 门槛<b id=low></b></div><div class=goal>4,000 目标<b id=high></b></div><div id=note></div></section>
+<section><h2>进度明细</h2><div id=detail></div><hr><div class="row entry">装备小计<b id=sub></b></div><label class="row entry" for=bag>背包剩余白金<input id=bag type=number min=0 max=99999 value=0></label><small>仅填未消耗的勋章，避免重复计算。</small><hr>
+<label class="row entry" for=sale>账号售价（元）<input id=sale type=text inputmode=decimal autocomplete=off placeholder="输入售价" maxlength=20></label>
+<div class="row entry">每枚白金<output id=unit aria-live=polite>—</output></div><small id=unitHint></small></section>
+<section><h2>方案对比</h2><select id=plans aria-label="选择方案"></select><div class=row><button id=load>载入</button><button class=accent id=jump>保存角色 ↓</button><button id=del>删除</button></div><small id=from></small></section></aside></main>
+<section id=archive>
+<div class=row><h2>角色档案<span id=count></span></h2><span class=sp></span><input id=query type=search placeholder="搜索角色、职业、区服或备注" aria-label="搜索角色档案" size=26></div>
+<form id=profile>
+<label>角色名或商品编号<input id=who maxlength=60 required placeholder="输入角色名或编号"></label>
+<label>职业<select id=job><option value="">选择职业</option><option>剑星</option><option>守护星</option><option>杀星</option><option>弓星</option><option>魔道星</option><option>精灵星</option><option>治愈星</option><option>护法星</option><option>拳星</option></select></label>
+<label>区服<select id=realm><option value="">选择区服</option><optgroup label="天族"><option>天族-希埃爾</option><option>天族-奈薩肯</option><option>天族-白傑爾</option><option>天族-凱西內爾</option><option>天族-尤斯迪埃</option><option>天族-艾瑞爾</option><option>天族-普雷奇翁</option><option>天族-梅斯蘭泰達</option><option>天族-希塔尼耶</option><option>天族-納尼亞</option><option>天族-塔哈巴達</option><option>天族-路特斯</option><option>天族-菲爾諾斯</option><option>天族-達彌努</option><option>天族-卡薩卡</option><option>天族-巴卡爾摩</option><option>天族-天加隆</option><option>天族-科奇隆</option><option>天族-伊修特勒</option><option>天族-提亞馬特</option></optgroup><optgroup label="魔族"><option>魔族-伊斯拉佩爾</option><option>魔族-吉凱爾</option><option>魔族-崔妮爾</option><option>魔族-露梅爾</option><option>魔族-瑪爾庫坦</option><option>魔族-阿斯佩爾</option><option>魔族-艾萊修奇卡</option><option>魔族-布里特拉</option><option>魔族-奈蒙</option><option>魔族-哈達爾</option><option>魔族-盧德萊</option><option>魔族-鄔爾古倫</option><option>魔族-默尼</option><option>魔族-奧達爾</option><option>魔族-簡卡卡</option><option>魔族-克羅梅德</option><option>魔族-奎靈</option><option>魔族-巴巴隆</option><option>魔族-法夫尼爾</option><option>魔族-因得納赫</option></optgroup></select></label>
+<label>备注<input id=memo maxlength=300 placeholder="商品链接、卖家或其他信息"></label>
+<button class=accent id=save>保存角色</button>
+</form>
+<small id=notice role=status>保存当前配装、库存和售价。记录仅保存在本机浏览器中。</small>
+<div id=records><table><thead><tr><th>角色 / 编号</th><th>职业</th><th>区服</th><th>总白金</th><th>售价</th><th>元 / 枚</th><th>备注</th><th>操作</th></tr></thead><tbody id=rows></tbody></table></div>
+</section>
+<footer>本地自动保存　·　按所选装备的商店标价计入一次　·　点选装备即更新，悬停查看点数</footer>
+<dialog id=rules><form id=form><div class=row><h2>装备单价</h2><div class=sp></div><button type=button onclick="this.closest('dialog').close()">关闭</button></div>
+<p>按游戏商店填每件装备的完整白金标价。两档弓的名称在截图中被截断，主武器按价格区分。空白的真亲卫部位暂不可选，补价后可用。</p>
+<table><thead><tr><th>部位</th><th>军团长</th><th>亲卫</th><th>亲卫高档</th><th>真亲卫</th><th>军团高档</th></tr></thead><tbody id=rate></tbody></table>
+<p>耳环和戒指均按单件计价。保存后所有方案按新单价重算。</p>
+<div class=row><button type=button id=defaults>恢复默认值</button><div class=sp></div><button class=accent>保存设置</button></div></form></dialog>
+<dialog id=importer><h2>粘贴装备</h2><p>支持盼之商品里的简繁体装备明细。请只粘贴一套装备，含“装备强化”段落即可。识别后将替换当前装备，库存归零，请另填。</p><textarea id=raw placeholder="例如　[真]守衛者親衛隊長巨劍，守衛者軍團長臂甲…"></textarea><p id=found></p><div class=row><button onclick="this.closest('dialog').close()">取消</button><div class=sp></div><button class=accent id=accept>应用识别结果</button></div></dialog>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),clone=structuredClone;
+const names='主武器 臂甲 胸甲 腿甲 头盔 肩甲 手套 长靴 披风 项链 耳环Ⅰ 耳环Ⅱ 戒指Ⅰ 戒指Ⅱ'.split(' '),type=[0,1,2,3,4,5,6,7,8,9,10,10,11,11],tiers=['未选','军团长','亲卫','亲卫高档','真亲卫','军团长高档'],colors=['#9caec1','#80c5ee','#c3a8ff','#ffad82','#f6d490','#80c5ee'];
+const rates=[[240,520,620,830,290],[240,520,null,830],[160,350,null,455],[120,260,null,null],[100,220,null,285],[100,220,null,null],[80,170,null,220],[100,220,null,285],[80,170,null,null],[100,260,null,null],[80,210,null,null],[60,150,null,195]];
+const seal='<svg viewBox="0 0 64 64" fill="none" stroke="#ebce92" stroke-width="2"><path d="M17 35L9 59L22 53L29 62L33 43M47 35L55 59L42 53L35 62L31 43" fill="#293c56"/><circle cx="32" cy="25" r="22" fill="#172a42"/><circle cx="32" cy="25" r="18"/><path d="M32 7L37 20L49 25L37 30L32 43L27 30L15 25L27 20Z" fill="#eacd8b"/><path d="M32 16L35 25L32 34L29 25Z" fill="#142d3e" stroke="none"/></svg>';
+$('logo').innerHTML=$('water').innerHTML=seal;
+const icons=['M3 21L9 15M3 12L12 21M6 15L17 4L22 2L20 8L9 18','M5 4L19 2L17 20L7 22ZM6 9L18 7M7 17L17 15','M8 3Q12 10 16 3L22 6L20 12L17 10V21H7V10L4 12L2 6ZM8 14L12 17L16 14','M6 3H18L21 21H14L12 11L10 21H3ZM6 6H18','M3 16V11A9 9 0 0 1 21 11V16L16 21V13L20 11H4L8 13V21ZM12 4V16','M2 14Q3 3 15 5L22 12L19 19L8 16ZM4 11L19 15','M6 20L2 11L4 9L8 12V4H11V10V2H14V10V3H17V11V6H20V15L17 21Z','M10 3H20L17 16L20 19V21H3V18L10 14ZM10 7H19','M8 3L16 3L21 21Q12 17 3 21ZM8 6L5 18M16 6L19 18','M2 4Q4 15 12 15Q20 15 22 4M12 14L15 18L12 22L9 18Z','M14 10C4 12 4 0 13 3Q17 4 16 7M12 10L17 16L12 22L7 16Z','M7 6L10 2H14L17 6L12 10ZM8 8A7 7 0 1 0 16 8'];
+const examples=[{"label": "双真武器", "items": [4, 4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "bag": 0}, {"label": "真武器与防具", "items": [4, 4, 4, 2, 4, 2, 4, 4, 2, 2, 2, 2, 2, 2], "bag": 0}, {"label": "最高档组合", "items": [4, 4, 4, 2, 4, 2, 4, 4, 2, 2, 2, 2, 4, 4], "bag": 0}, {"label": "混搭与库存", "items": [4, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "bag": 193}, {"label": "军团长混搭", "items": [4, 4, 4, 1, 4, 1, 4, 4, 1, 1, 1, 1, 1, 1], "bag": 0}],blank=()=>({items:Array(14).fill(0),bag:0,label:''}),key='platinumShop1';
+let state={cur:blank(),saved:[],prices:clone(rates)},historyList=[],result='',draft;
+try{
+ const current=JSON.parse(localStorage.getItem(key)),old=JSON.parse(localStorage.getItem('platinum1'));
+ if(current)state=current;
+ else if(old){state.cur=old.cur;state.saved=old.saved}
+}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify(state));return true}catch{$('status').textContent='浏览器未保存'}}
+function remember(){historyList.push(clone(state.cur));if(historyList.length>40)historyList.shift()}
+function update(fn){remember();fn(state.cur);render()}
+function build(){
+ $('list').innerHTML=names.map((n,i)=>([0,2,9].includes(i)?'<div class=group>'+({0:'武器',2:'防具',9:'首饰'})[i]+'<span id=g'+i+'></span></div>':'')+'<div class=slot><div class=row><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"><path d="'+icons[type[i]]+'"/></svg><strong>'+n+'</strong></div><nav class="'+(i?'':'mainhand')+'">'+(i?[0,1,2,4]:[0,1,5,2,3,4]).map(j=>{let t=tiers[j];return j===3&&i?'':'<button style="--c:'+colors[j]+(j===4&&i?';grid-column:span 2':'')+'" data-i="'+i+'" data-j="'+j+'" aria-label="'+n+' '+t+'">'+t+'</button>'}).join('')+'</nav><output id=o'+i+'></output></div>').join('')}
+function calc(i,j){
+ const price=j?state.prices[type[i]][j-1]:0;
+ return {v:price??0,missing:price==null}
+}
+function priceInfo(value){
+const raw=(value||'').trim().replace(/^[¥￥]\s*/,'').replaceAll('，',',');
+ const valid=/^(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(raw);
+ const amount=Number(raw.replaceAll(',','')), cents=Math.round(amount*100);
+ const ok=valid&&amount>0&&Number.isSafeInteger(cents);
+ return {ok,amount,cents}
+}
+function unitText(cents,total,missing){
+ const per=missing?Math.ceil(cents/total):Math.round(cents/total);
+ return (missing?'≤ ':'')+(per/100).toFixed(2)
+}
+const fields=['who','job','realm','memo'];
+function render(){
+ for(const k of ['job','realm']){const v=state.cur[k];if(v&&![...$(k).options].some(o=>o.value===v))$(k).add(new Option(v,v))}
+ for(const k of fields)$(k).value=state.cur[k]??(k==='who'?state.cur.label:'');
+ $('notice').textContent='保存当前配装、库存和售价。记录仅保存在本机浏览器中。';
+ let {items,bag,label}=state.cur,missing=[],groups=[0,0,0];
+ document.querySelectorAll('nav button').forEach(b=>{let i=+b.dataset.i,j=+b.dataset.j,c=calc(i,j);b.setAttribute('aria-pressed',items[i]===j);b.disabled=c.missing&&items[i]!==j;
+ b.title=names[i]+' · '+tiers[j]+'　'+(c.missing?'未提供标价':c.v+' 枚');
+ if(!i&&j)b.innerHTML=(['','军团长','亲卫','亲卫','真亲卫','军团长'][j])+'<span>'+fmt(c.v)+'</span>';
+ if(i&&j===4)b.textContent=c.missing?'暂无标价':'真亲卫'
+ });
+ items.forEach((j,i)=>{let c=calc(i,j);if(c.missing)missing.push(names[i]);groups[i<2?0:i<9?1:2]+=c.v;
+ let o=$('o'+i);o.textContent=c.missing?'待补':j?fmt(c.v):'—';o.className=c.missing?'warn':'';
+ });
+ let sub=groups.reduce((a,b)=>a+b),total=sub+bag;
+ [0,2,9].forEach((i,k)=>$('g'+i).textContent=fmt(groups[k])+' 枚');
+ $('total').textContent=fmt(total)+(missing.length?'+':'');$('sub').textContent=fmt(sub)+(missing.length?'+':'');$('fill').style.width=Math.min(100,total/40)+'%';
+ $('caption').textContent='已选 '+items.filter(Boolean).length+' / 14 件　·　真亲卫 '+items.filter(x=>x===4).length+' 件';
+ $('note').textContent=missing.length?missing.join('、')+' 缺少真亲卫标价，未计入总额。请换档或补录单价。':'';
+ $('detail').innerHTML=['武器','防具','首饰'].map((t,i)=>'<div class="entry row">'+t+'<b>'+fmt(groups[i])+'</b></div>').join('');
+ for(let [id,n] of [['low',3500],['high',4000]]){let el=$(id);el.className=total>=n?'ok':'';el.textContent=total>=n?'已达到'+(total>n?' · 超 '+fmt(total-n):''):(missing.length?'已计部分差 ':'还差 ')+fmt(n-total)}
+ if(document.activeElement!==$('bag'))$('bag').value=bag;
+ $('from').textContent=label?'基于 '+label:'修改自动保存在本机';
+ $('undo').disabled=!historyList.length;
+ result='白金进度 '+$('total').textContent+' 枚（装备 '+$('sub').textContent+'，库存 '+bag+'）'+(missing.length?'，缺价未计：'+missing.join('、'):'')+'\n'+items.map((j,i)=>j?names[i]+' '+tiers[j]+' '+(calc(i,j).missing?'待补':calc(i,j).v):'').filter(Boolean).join('，');
+ const sale=$('sale');
+ if(document.activeElement!==sale)sale.value=state.cur.sale??'';
+ const {ok,amount,cents}=priceInfo(sale.value);
+ sale.setAttribute('aria-invalid',!!sale.value.trim()&&!ok);
+ let hint='售价 ÷（装备白金 + 背包白金）',unit='—';
+ if(sale.value.trim()&&!ok)hint='请输入大于 0 的售价，最多两位小数';
+ else if(ok&&!total)hint='请先选择有标价的装备或填写背包白金';
+ else if(ok){
+  unit=unitText(cents,total,missing.length)+' 元';
+  if(missing.length)hint='部分装备缺价，仅显示单价上限';
+  result+='\n账号售价 '+amount+' 元 · 每枚白金 '+unit+(missing.length?'（上限）':'');
+ }
+ $('unit').textContent=unit;$('unitHint').textContent=hint;
+ persist()
+}
+$('list').onclick=e=>{let b=e.target.closest('button');if(b)update(c=>c.items[+b.dataset.i]=+b.dataset.j)};
+document.querySelectorAll('[data-all]').forEach(b=>b.onclick=()=>update(c=>{c.label="";c.items=type.map(k=>+b.dataset.all===4?(state.prices[k][3]==null?2:4):+b.dataset.all)}));
+$('clear').onclick=()=>update(()=>state.cur=blank());
+$('undo').onclick=()=>{if(historyList.length)state.cur=historyList.pop();render()};
+$('sale').onfocus=remember;
+$('sale').oninput=e=>{state.cur.sale=e.target.value;render()};
+$('bag').onfocus=remember;
+$('bag').oninput=e=>{state.cur.bag=Math.min(99999,Math.max(0,Math.floor(+e.target.value||0)));render()};
+$('bag').onblur=()=>$('bag').value=state.cur.bag;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(result);$('status').textContent='已复制';setTimeout(()=>$('status').textContent='',1800)}catch{prompt('复制结果',result)}};
+function showRecords(){
+ const q=$('query').value.trim().toLowerCase();
+ $('count').textContent=state.saved.length;
+ const rows=$('rows');rows.replaceChildren();
+ state.saved.forEach((r,i)=>{
+  const name=r.who||r.label;
+  if(![name,r.job,r.realm,r.memo].join(' ').toLowerCase().includes(q))return;
+  const tr=rows.insertRow(),parts=r.items.map((j,k)=>calc(k,j)),missing=parts.some(c=>c.missing);
+  const total=parts.reduce((n,c)=>n+c.v,r.bag||0),{ok,amount,cents}=priceInfo(r.sale);
+  for(const v of [name,r.job,r.realm,fmt(total)+(missing?'+':''),ok?'¥'+fmt(amount):'',ok&&total?unitText(cents,total,missing):'',r.memo])tr.insertCell().textContent=v||'—';
+  const actions=tr.insertCell();
+  for(const title of ['载入','删除']){
+   const btn=document.createElement('button');btn.textContent=title;
+   btn.onclick=()=>{$('plans').value=i;$('plans').onchange();if(title==='载入'){$('load').click();window.scrollTo(0,0)}else $('del').click()};
+   actions.append(btn)
+  }
+ });
+ if(!rows.children.length){const cell=rows.insertRow().insertCell();cell.colSpan=8;cell.className='empty';cell.textContent=q?'未找到匹配的角色':'保存第一个角色后，可在这里查看和载入配装。'}
+}
+$('query').oninput=showRecords;
+$('jump').onclick=()=>{$('archive').scrollIntoView();$('who').focus()};
+for(const k of fields)$(k).oninput=()=>{state.cur[k]=$(k).value;$('notice').textContent='点击保存角色，将新增一条记录。';persist()};
+function menu(){
+ showRecords();
+ $('plans').replaceChildren(...[...state.saved,...examples].map((s,i)=>new Option((i<state.saved.length?'':'示例 · ')+s.label,i)));
+ $('plans').onchange=()=>$('del').disabled=+$('plans').value>=state.saved.length;$('plans').onchange()
+}
+$('profile').onsubmit=e=>{
+ e.preventDefault();
+ const r=clone(state.cur);
+ for(const k of fields)r[k]=$(k).value.trim();
+ if(!r.who){$('notice').textContent='请填写角色名或商品编号';$('who').focus();return}
+ if(r.sale?.trim()&&!priceInfo(r.sale).ok){$('sale').focus();$('notice').textContent='请检查售价';return}
+ r.label=[r.who,r.job,r.realm].filter(Boolean).join(' · ');
+ state.saved.unshift(r);
+ if(!persist()){state.saved.shift();$('notice').textContent='保存失败，请检查浏览器存储空间';return}
+ $('query').value='';menu();$('notice').textContent='已保存「'+r.who+'」，最新记录排在最前。';
+};
+$('load').onclick=()=>update(()=>state.cur=clone([...state.saved,...examples][+$('plans').value]));
+$('del').onclick=()=>{let i=+$('plans').value;if(i<state.saved.length&&confirm('删除「'+state.saved[i].label+'」的存档？')){state.saved.splice(i,1);persist();menu()}};
+function form(a){
+ $('rate').innerHTML=a.map((r,i)=>'<tr><td>'+names[type.indexOf(i)].replace('Ⅰ','')+'</td>'+Array.from({length:5},(_,j)=>{let v=r[j];return (j===2||j===4)&&i?'<td>—</td>':'<td><input type=number min=0 max=99999 '+(i>=2&&j===3?'placeholder="待补"':'required')+' data-r="'+i+'" data-c="'+j+'" value="'+(v??'')+'"></td>'}).join('')+'</tr>').join('')
+}
+$('config').onclick=()=>{form(state.prices);$('rules').showModal()};
+$('defaults').onclick=()=>form(rates);
+$('form').onsubmit=e=>{e.preventDefault();$('rate').querySelectorAll('input').forEach(b=>state.prices[b.dataset.r][b.dataset.c]=b.value===''?null:+b.value);$('rules').close();render();showRecords()};
+function parse(t){
+ const c=blank();let found=[];
+ const parts=t.split(/装备强化[：:]|裝備強化[：:]/)[1]||t;
+ for(let l of parts.split(/[，,、\n；;]+/)){
+ let m=l.match(/(親衛隊長|亲卫队长|軍團長|军团长)(巨劍|巨剑|長劍|长剑|短劍|短剑|釘錘|钉锤|戰錘|战锤|弓|法杖|魔法書|魔法书|寶珠|宝珠|拳甲|拳套|臂甲|盾牌|胸甲|腿甲|頭盔|头盔|肩甲|手套|長靴|长靴|披風|披风|項鍊|項鏈|项链|耳環|耳环|戒指)/);
+ if(!m)continue;
+ let i=['','臂甲盾牌','胸甲','腿甲','頭盔头盔','肩甲','手套','長靴长靴','披風披风','項鍊項鏈项链','耳環耳环','','戒指'].findIndex(a=>a.includes(m[2]));
+ if(i<0)i=0;if((i===10||i===12)&&c.items[i])i++;if(c.items[i])continue;
+ let j=/軍|军/.test(m[1])?(!i&&/精銳|精锐/.test(l)?5:1):l.includes('真')?4:!i&&/精銳|精锐/.test(l)?3:2;
+ c.items[i]=j;found.push(names[i]+' '+tiers[j])
+ }
+ $('found').textContent=found.length?'识别 '+found.length+' 件，请核对。'+found.join('、'):'未找到完整的军团长或亲卫队长装备名称。';
+ $('accept').disabled=!found.length;return c
+}
+$('paste').onclick=()=>{$('raw').value='';$('found').textContent='';$('accept').disabled=true;$('importer').showModal()};
+$('raw').oninput=e=>draft=parse(e.target.value);
+$('accept').onclick=()=>{update(()=>state.cur=draft);$('importer').close()};
+build();menu();render()
+</script></html>
